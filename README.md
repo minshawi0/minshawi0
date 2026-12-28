@@ -9,6 +9,7 @@ I've worked on projects in several different areas. Here are the main ones:
 
 | Project | What it does | Built with |
 |---|---|---|
+| [**provequote**](https://github.com/minshawi0/provequote) | Checks that an AI's quote is really on the web page and that its numbers match. Blocks links into private networks (SSRF) | Python |
 | [**uav-ids-difs**](https://github.com/minshawi0/uav-ids-difs) | Detects attacks on drone networks. My team's graduation project, reproducing a 2026 research paper | PyTorch, Jupyter |
 | [**net-sentinel**](https://github.com/minshawi0/net-sentinel) | Finds network attacks in packet captures with 10 detectors mapped to MITRE ATT&CK | Python, Scapy, PyQt5 |
 | [**crypto-algorithms**](https://github.com/minshawi0/crypto-algorithms) | AES-128, DSA and elliptic-curve ElGamal, plus a signature forgery attack. Built with a teammate | Java |
