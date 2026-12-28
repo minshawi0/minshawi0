@@ -1,0 +1,27 @@
+# Hi, I'm Mohamed
+
+I build AI automation with Python, and I come from cybersecurity. I'm in my final year of Networks & Cybersecurity at
+Cairo University (Faculty of Computers and Artificial Intelligence), graduating in June 2027.
+
+## Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**uav-ids-difs**](https://github.com/minshawi0/uav-ids-difs) | Detects attacks on drone networks. My team's graduation project, reproducing a 2026 research paper | PyTorch, Jupyter |
+| [**net-sentinel**](https://github.com/minshawi0/net-sentinel) | Finds network attacks in packet captures with 10 detectors mapped to MITRE ATT&CK | Python, Scapy, PyQt5 |
+| [**crypto-algorithms**](https://github.com/minshawi0/crypto-algorithms) | AES-128, DSA and elliptic-curve ElGamal, plus a signature forgery attack. Built with a teammate | Java |
+
+**Private work:** a lead research and outreach platform with human approval on every message (FastAPI, React,
+PostgreSQL), and an automated video pipeline that renders on the GPU (Python, Docker, FFmpeg).
+
+**Open source:** [a cleanup fix for Atomic Red Team](https://github.com/redcanaryco/atomic-red-team/pull/3548), in review.
+
+## Skills
+
+- **Security:** Splunk, Wazuh, IBM QRadar, Sysmon, Wireshark, MITRE ATT&CK
+- **AI and automation:** LLM APIs, RAG, n8n, PyTorch
+- **Development:** Python, Java, TypeScript, SQL, FastAPI, React, Docker, Linux
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mohmmed-minshawi-9a442530b) · [TryHackMe](https://tryhackme.com/p/Mr.Qlex) (top 2%)
