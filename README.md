@@ -1,7 +1,7 @@
 # Hi, I'm Mohamed
 
-I build AI automations using Python, and I originally come from cybersecurity. I'm currently in the fourth year of my
-computer science degree at Cairo University, graduating in June 2027.
+I build AI automations using Python, and I originally come from cybersecurity. I'm currently in my fourth year at the
+Faculty of Computers and Artificial Intelligence, Cairo University, graduating in June 2027.
 
 ## Projects
 
