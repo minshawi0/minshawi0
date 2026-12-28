@@ -17,7 +17,7 @@ I've worked on projects in several different areas. Here are the main ones:
 **Private work:** a lead research and outreach platform with human approval on every message (FastAPI, React,
 PostgreSQL), and an automated video pipeline that renders on the GPU (Python, Docker, FFmpeg).
 
-**Open source:** [a cleanup fix for Atomic Red Team](https://github.com/redcanaryco/atomic-red-team/pull/3548), in review.
+**Open source:** [a fix for SigmaHQ's Elasticsearch converter](https://github.com/SigmaHQ/pySigma-backend-elasticsearch/pull/322), where 15 detection rules checked a field that is never filled in, and [a cleanup fix for Atomic Red Team](https://github.com/redcanaryco/atomic-red-team/pull/3548). Both are in review.
 
 ## Skills
 
