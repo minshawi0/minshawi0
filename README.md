@@ -1,30 +1,50 @@
-# Hi, I'm Mohamed
+<picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="hero-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="hero-light-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
+    <img src="hero-light.svg" width="100%" alt="A portrait of Mohamed Menshawi in hex digits, next to a detection rule. Title: AI Automation Engineer. Condition: ai and security.">
+  </picture>
 
-I build AI automations using Python, and I originally come from cybersecurity. I'm currently in my fourth year at the
-Faculty of Computers and Artificial Intelligence, Cairo University, graduating in June 2027.
+## Start with these
 
-## Projects
+<a href="https://github.com/minshawi0/provequote">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/provequote-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="cards/provequote-light-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="cards/provequote-dark.svg">
+    <img src="cards/provequote-light.svg" width="100%" alt="provequote: did the AI make that up? It checks that a quote and its numbers are really on the web page. Python, on PyPI.">
+  </picture>
+</a>
 
-I've worked on projects in several different areas. Here are the main ones:
+<a href="https://github.com/minshawi0/uav-ids-difs">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/uav-ids-difs-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="cards/uav-ids-difs-light-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="cards/uav-ids-difs-dark.svg">
+    <img src="cards/uav-ids-difs-light.svg" width="100%" alt="uav-ids-difs: can AI catch attacks on drones? My team's graduation project, reproducing a 2026 paper. 34 of 36 results within 5 points. PyTorch.">
+  </picture>
+</a>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**uav-ids-difs**](https://github.com/minshawi0/uav-ids-difs) | Detects attacks on drone networks. My team's graduation project, reproducing a 2026 research paper | PyTorch, Jupyter |
-| [**provequote**](https://github.com/minshawi0/provequote) | Checks that an AI's quote is really on the web page and that its numbers match. Blocks links into private networks (SSRF) | Python |
-| [**net-sentinel**](https://github.com/minshawi0/net-sentinel) | Finds network attacks in packet captures with 10 detectors mapped to MITRE ATT&CK | Python, Scapy, PyQt5 |
-| [**crypto-algorithms**](https://github.com/minshawi0/crypto-algorithms) | AES-128, DSA and elliptic-curve ElGamal, plus a signature forgery attack. Built with a teammate | Java |
+<picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/cartoons-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="cards/cartoons-light-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="cards/cartoons-dark.svg">
+    <img src="cards/cartoons-light.svg" width="100%" alt="Cartoon machine: turns a finished story into a cartoon video, with the voice, the animation and the render. Nothing uploads without my tap. Private code.">
+  </picture>
 
-**Private work:** a lead research and outreach platform with human approval on every message (FastAPI, React,
-PostgreSQL), and an automated video pipeline that renders on the GPU (Python, Docker, FFmpeg).
+## Open source, in review
 
-**Open source:** [a fix for SigmaHQ's Elasticsearch converter](https://github.com/SigmaHQ/pySigma-backend-elasticsearch/pull/322), where 15 detection rules checked a field that is never filled in, and [a cleanup fix for Atomic Red Team](https://github.com/redcanaryco/atomic-red-team/pull/3548). Both are in review.
+- **[SigmaHQ #322](https://github.com/SigmaHQ/pySigma-backend-elasticsearch/pull/322):** 15 detection rules checked a field that is never filled in.
+- **[Atomic Red Team #3548](https://github.com/redcanaryco/atomic-red-team/pull/3548):** a Linux persistence test that didn't clean up after itself.
 
-## Skills
+## Also built
 
-- **Security:** Splunk, Wazuh, IBM QRadar, Sysmon, Wireshark, MITRE ATT&CK
-- **AI and automation:** LLM APIs, RAG, n8n, PyTorch
-- **Development:** Python, Java, TypeScript, SQL, FastAPI, React, Docker, Linux
+A lead research and outreach platform where a person approves every message (FastAPI, React, PostgreSQL, private code),
+and [net-sentinel](https://github.com/minshawi0/net-sentinel), which finds network attacks in packet captures with 10 detectors mapped to MITRE
+ATT&CK (Python, Scapy).
 
-## Contact
+**Security:** Splunk, Wazuh, IBM QRadar, Sysmon, Wireshark<br>
+**AI and automation:** LLM APIs, RAG, n8n, PyTorch<br>
+**Development:** Python, TypeScript, Java, SQL, Docker, Linux
 
-[LinkedIn](https://www.linkedin.com/in/mohmmed-minshawi-9a442530b) · [TryHackMe](https://tryhackme.com/p/Mr.Qlex) (top 2%)
+[LinkedIn](https://www.linkedin.com/in/mohamed-el-menshawi-9a442530b) · [TryHackMe, top 2%](https://tryhackme.com/p/Mr.Qlex)
